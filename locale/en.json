@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Local Study Workbench",
+    "description": "A left-sidebar study workbench with an embedded assistant: quick reference, drills, a wrong-answer book, timed mock exams, full-paper practice, notes, review cards and study planning. No content is bundled: set a local data directory you are allowed to use in the plugin settings or STUDY_WORKBENCH_SKILL_DIR. Your study data stays on this machine; the assistant uses the model selected in DSH settings.",
+    "detail": "docs/DETAIL.md"
+  }
+}

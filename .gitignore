@@ -1,0 +1,41 @@
+# Dependencies and generated packages
+node_modules/
+*.tgz
+npm-debug.log*
+
+# Local study data and personal state — never commit
+state.json
+questions/
+papers/
+chat-images/
+.study-workbench/
+
+# Private material and local screenshots
+*.pdf
+*.mp3
+*.wav
+*.mp4
+*.mov
+*.webm
+shots/
+voice/
+video-stills/
+
+# Environment, API keys, accounts
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Test and coverage leftovers
+coverage/
+.nyc_output/
+test-output/

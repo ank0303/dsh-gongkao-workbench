@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "公考学习工作台",
+    "description": "左侧栏学习工作台 + 内嵌助手：速查、刷题、错题本、模拟考试、整卷做题、笔记、复习卡片与备考规划。默认不内置资料；在插件设置或 STUDY_WORKBENCH_SKILL_DIR 中配置你有权使用的本地资料目录，以 references/ 和 examples/ 作本地索引。题库空时可自行导入，学习数据保存在本机。助手使用的模型由 DSH 设置决定。",
+    "detail": "docs/DETAIL.md"
+  }
+}
