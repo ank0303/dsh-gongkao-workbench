@@ -36,13 +36,17 @@ $ node --test tests/*.test.mjs
 ## 环境要求、安装与启动
 
 - **DSH**：`0.3.0-rc.4` 或之上同系列版本（`package.json` 的 `engines.dsh` 为 `^0.3.0-rc.4`，已在运行中的 `0.3.0-rc.4` 上校验）。
-- **Node.js**：运行与测试使用 Node 24；插件本身只用 Node 内置模块。UI 依赖由 DSH 提供，不需要额外构建。
+- **Node.js**：桌面版 DSH 自带运行环境，无需安装；`npx @deepseek-ai/dsh web` 方式需 Node.js 22.19+ 或 24+。插件本身只用 Node 内置模块，UI 依赖由 DSH 提供，不需要额外构建。
 
-`dsh-gongkao-workbench` 是一个 DSH bundle，仓库根目录有 `cordis.patch.yml` 与 `package.json#dsh`。把它作为本地插件目录安装到 DSH 的 profile：
+**完全新手 / 零命令行**：请直接看 [docs/INSTALL.md](docs/INSTALL.md)（含可直接复制给豆包等 AI 助手的代装提示词，以及一步一步的图文思路）。
 
-1. 用 DSH 的插件管理入口安装或添加本地目录形式的 bundle（在 DSH 的 **Plugins → Add plugin** 选择这个仓库的绝对目录；不需要 `npm install`）。也可由熟悉 DSH 的用户把它放入自己的 bundle 配置。
-2. 在 Plugins 中确认插件已启用；布局中会出现「公考学习工作台」侧栏入口或主区域面板。
-3. 启动／重启 DSH。界面上方出现标签页即已加载；首次打开时资料源为空，会显示「尚未配置资料源」。
+**一条命令安装**（在 DSH 终端执行，已实测）：
+
+```powershell
+dsh plugin --profile desktop add github:ank0303/dsh-gongkao-workbench
+```
+
+装完重启 DSH，左侧栏会出现「公考学习工作台」。也可以把仓库下载到本地后用 DSH 的 **Plugins → Add plugin** 指向本地目录，不需要 `npm install`。首次打开时资料源为空，会显示「尚未配置资料源」，属正常现象。
 
 如果只想试运行源码，在仓库根目录先做：
 
