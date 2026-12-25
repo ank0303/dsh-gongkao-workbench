@@ -16,11 +16,12 @@
 
 1. 检查我电脑上有没有装 DeepSeek Harness（DSH）。没有的话，帮我从官网 https://deepseek.com/harness 下载 Windows 64 位桌面安装包（或 macOS Apple 芯片版），双击安装并打开。
 2. 打开 DSH 后，先在「设置 → 模型」里登录或配置一个我能用的模型（API Key 只填在 DSH 里，不要发给我、不要写进任何公开文件）。
-3. 帮我执行这一条命令安装插件（在 DSH 的命令行里，默认 desktop profile）：
+3. 如果我没有模型可用，请再帮我装一个可选的模型插件 dsh-our-free-model（第三方开源项目，装不装随我）：按它自己的说明安装——仓库 https://github.com/Ebony-Vinyl/dsh-our-free-model（npm 包名 dsh-our-free-model），装完重启 DSH，按它 README 的说明配置免 Key 模型。装之前先读它的 README 和许可，确认它符合我的需要。
+4. 帮我执行这一条命令安装本插件（在 DSH 的命令行里，默认 desktop profile）：
    dsh plugin --profile desktop add github:ank0303/dsh-gongkao-workbench
    如果提示找不到 dsh 命令，就先找到 DSH 的安装目录，从那里打开终端再运行；或者用 DSH 界面里的「插件 → 添加插件」填写仓库地址 https://github.com/ank0303/dsh-gongkao-workbench。
-4. 装完重启 DSH，确认左侧栏出现「公考学习工作台」。
-5. 告诉我怎么填资料源（skillDir 或 STUDY_WORKBENCH_SKILL_DIR），但我自己有权使用的资料在哪里我会告诉你，不要替我下载任何课程或题库，也不要改动我原有的个人资料文件。
+5. 装完重启 DSH，确认左侧栏出现「公考学习工作台」。
+6. 告诉我怎么填资料源（skillDir 或 STUDY_WORKBENCH_SKILL_DIR），但我自己有权使用的资料在哪里我会告诉你，不要替我下载任何课程或题库，也不要改动我原有的个人资料文件。
 
 注意：不要上传我的 API Key、账号信息或学习记录；不要改动与本插件无关的个人文件。
 ```
@@ -37,6 +38,8 @@
 - **Linux / Intel Mac / 服务器**：先装 Node.js 22.19+ 或 24+，然后运行 `npx @deepseek-ai/dsh web`，浏览器打开本地地址。
 
 打开 DSH，在 **设置 → 模型** 里登录或填一个模型提供方（没有模型的话「学习助手」不能用，但刷题、错题、笔记仍可用）。
+
+> **可选：没有模型？** 可以另外装第三方插件 [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)（npm 包名 `dsh-our-free-model`），它用于在 DSH 里方便地配置免 Key 的免费模型。它是别人维护的独立开源项目，不是本插件的一部分；装不装、用不用由你决定，安装前请先看它自己的 README 与许可。文档里只给名字和链接，没有替你装。
 
 ### 第 2 步：安装本插件
 
