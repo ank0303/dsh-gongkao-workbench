@@ -38,7 +38,7 @@ $ node --test tests/*.test.mjs
 - **DSH**：`0.3.0-rc.4` 或之上同系列版本（`package.json` 的 `engines.dsh` 为 `^0.3.0-rc.4`，已在运行中的 `0.3.0-rc.4` 上校验）。
 - **Node.js**：运行与测试使用 Node 24；插件本身只用 Node 内置模块。UI 依赖由 DSH 提供，不需要额外构建。
 
-`dsh-local-study-workbench` 是一个 DSH bundle，仓库根目录有 `cordis.patch.yml` 与 `package.json#dsh`。把它作为本地插件目录安装到 DSH 的 profile：
+`dsh-gongkao-workbench` 是一个 DSH bundle，仓库根目录有 `cordis.patch.yml` 与 `package.json#dsh`。把它作为本地插件目录安装到 DSH 的 profile：
 
 1. 用 DSH 的插件管理入口安装或添加本地目录形式的 bundle（在 DSH 的 **Plugins → Add plugin** 选择这个仓库的绝对目录；不需要 `npm install`）。也可由熟悉 DSH 的用户把它放入自己的 bundle 配置。
 2. 在 Plugins 中确认插件已启用；布局中会出现「公考学习工作台」侧栏入口或主区域面板。
@@ -65,7 +65,7 @@ npm test
 ```yaml
 - insert:
     - id: study-workbench
-      name: 'dsh-local-study-workbench'
+      name: 'dsh-gongkao-workbench'
       config:
         skillDir: 'C:\Users\your-name\study-materials'
 ```

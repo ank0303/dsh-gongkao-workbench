@@ -1,6 +1,6 @@
 // local-study-workbench — Client half (overview, practice, wrong-answer book, notes, cards, assistant).
 window.__ModuleLoader__.load({
-  id: 'dsh-local-study-workbench',
+  id: 'dsh-gongkao-workbench',
   factory(require) {
     const React = require('react')
     const h = React.createElement

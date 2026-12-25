@@ -17,7 +17,7 @@ In your DSH profile configuration, give the inserted bundle row a `config` secti
 ```yaml
 - insert:
     - id: study-workbench
-      name: 'dsh-local-study-workbench'
+      name: 'dsh-gongkao-workbench'
       config:
         skillDir: 'C:\Users\your-name\study-materials'
 ```

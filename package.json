@@ -1,5 +1,5 @@
 {
-  "name": "dsh-local-study-workbench",
+  "name": "dsh-gongkao-workbench",
   "version": "0.1.0",
   "description": "面向公考备考的本地学习工作台，支持用户自有资料的练习、错题整理和复盘。No course content is bundled.",
   "type": "module",
@@ -45,7 +45,7 @@
   "author": "ank0303",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ank0303/dsh-local-study-workbench"
+    "url": "https://github.com/ank0303/dsh-gongkao-workbench"
   },
   "keywords": [
     "dsh-plugin",

@@ -1,4 +1,4 @@
 # study-workbench bundle patch: one package provides the Host and browser halves.
 - insert:
     - id: study-workbench
-      name: 'dsh-local-study-workbench'
+      name: 'dsh-gongkao-workbench'
