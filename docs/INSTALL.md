@@ -20,7 +20,7 @@
    dsh plugin --profile desktop add github:ank0303/dsh-gongkao-workbench
    如果提示找不到 dsh 命令，就先找到 DSH 的安装目录，从那里打开终端再运行；或者用 DSH 界面里的「插件 → 添加插件」填写仓库地址 https://github.com/ank0303/dsh-gongkao-workbench。
 4. 装完重启 DSH，确认左侧栏出现「公考学习工作台」。
-5. 告诉我怎么填资料源（skillDir 或 STUDY_WORKBENCH_SKILL_DIR），但我自己有权使用的资料在哪里我会告诉你，不要替我下载任何课程或题库，不要改 D:\考公 里的任何文件。
+5. 告诉我怎么填资料源（skillDir 或 STUDY_WORKBENCH_SKILL_DIR），但我自己有权使用的资料在哪里我会告诉你，不要替我下载任何课程或题库，也不要改动我原有的个人资料文件。
 
 注意：不要上传我的 API Key、账号信息或学习记录；不要改动与本插件无关的个人文件。
 ```
