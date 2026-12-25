@@ -71,3 +71,15 @@ Everything the workbench saves is local by default at `~/.dsh/study-workbench/` 
 - A data source is read only from the directory you specify. The configured location is not hard-coded and there is no network fetch for material.
 - The assistant is optional. It uses the model selected in DSH settings and the conversation is saved locally. Sending a question to the assistant will send the configured reference excerpt/prompt text to that model provider — review your model provider's terms before using sensitive material.
 - The repository contains only the application code and synthetic fixtures. Do not add your question bank, answers or `state.json` to it.
+
+
+## Community data source pointer (not hosted here)
+
+This repository **does not copy or bundle** any third-party question bank. If you are looking for public exam question collections to download to your own machine, here is one community-maintained repository that other authors run — described by its own title; it has its own usage terms and is unrelated to this project:
+
+- [ProfessorZhi/gwy-zhenti](https://github.com/ProfessorZhi/gwy-zhenti) — community compilation of national and provincial civil-service exam past papers (行测 / 申论), one Markdown file per paper.
+
+Please read that repository's own README first. Its copyright notice says the papers are based mainly on Fenbi's compiled editions with Huatu and public pages as supplements, that copyright belongs to the original rights holders, and that it is for study and research only, not for commercial use. It gives **no open-source license for redistribution**, so do not copy those questions into any public repository. Treat the link as a pointer to download from the original repo for your own local use, not as a grant of rights.
+
+How: put the Markdown you downloaded into your own data directory using the layout in [Directory layout](#directory-layout) above, then point skillDir / STUDY_WORKBENCH_SKILL_DIR at it. If the format differs, write an adapter yourself.
+
